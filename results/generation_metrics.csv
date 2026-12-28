@@ -1,0 +1,7 @@
+setting,samples,distinct_2,copy_rate,valid,impossible,no_claim,hallucination_rate
+greedy,200,0.005,0.0,200,0,0,0.0
+sample_t1.0,200,0.7227,0.01,18,38,144,0.6786
+sample_t0.5,200,0.1028,0.04,44,92,64,0.6765
+sample_t1.5,200,0.9393,0.0,3,5,192,0.625
+top_k5,200,0.0699,0.03,36,70,94,0.6604
+top_p0.9,200,0.5705,0.015,27,54,119,0.6667
